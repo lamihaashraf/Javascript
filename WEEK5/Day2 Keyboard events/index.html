@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    
+<input type="text" id="box" placeholder="type something.....">
+<p id="output"></p>
+
+
+
+ <script>
+
+const box=document.getElementById('box')
+const output=document.getElementById('output')
+
+// box.addEventListener('keypress', ()=>{
+//      output.textContent='keypressed....'
+// })
+
+
+
+
+// box.addEventListener('keyup', ()=>{
+//      output.textContent='key released....'
+// })
+
+
+
+box.addEventListener('keydown', ()=>{
+     output.textContent='key pressed....'
+})
+
+
+
+
+ </script>
+    
+</body>
+</html>

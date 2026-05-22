@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+<script>
+    // localStorage
+
+    
+    // const user='Lamiha'
+    // localStorage.setItem('username',user)
+
+
+
+
+
+
+    // const data={
+    //     username:'jseeel',
+    //     age:24,
+    //     city:'calicut'
+    // }
+
+    // const jsondata=JSON.stringify(data)
+    // const jsobj=JSON.parse(jsondata)
+    // console.log(jsobj)
+
+    // console.log( typeof data)
+    // console.log(jsondata)
+    // localStorage.setItem('data',JSON.stringify(data))
+    // const showdata=localStorage.getItem('data')
+    // console.log(JSON.parse(showdata))
+
+    // remove 
+    // localStorage.removeItem('data')
+
+    // localStorage.clear('data')
+
+
+
+
+
+    // sessionStorage
+
+    const user='Lamiha'
+    sessionStorage.setItem('username',user)
+
+
+    const data={
+        username:'jseeel',
+        age:24,
+        city:'calicut'
+    }
+
+    const jsondata=JSON.stringify(data)
+    console.log(jsondata)
+
+
+    const jsobj=JSON.parse(jsondata)
+    console.log(jsobj)
+
+
+
+
+    console.log( typeof data)
+    console.log(jsondata)
+
+
+
+    sessionStorage.setItem('data',JSON.stringify(data))
+    const showdata=sessionStorage.getItem('data')
+    console.log(JSON.parse(showdata))
+
+
+    // remove 
+    // sessionStorage.removeItem('data')
+
+    // sessionStorage.clear('data')
+
+</script>
+
+</body>
+</html>

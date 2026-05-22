@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form id="contactForm">
+<input type="text" name="user_name" placeholder="Your Name">
+
+<input type="email" name="user_email" placeholder="Your Email">
+
+<textarea name="message" placeholder="Your Message"></textarea>
+
+<button type="submit">Send</button>
+</form>
+
+<script
+src="https://cdn.jsdelivr.net/npm/emailjs-com@2/dist/email.min.js"></script>
+<script>
+emailjs.init("QQML6XaLeNQ88YimJ");
+document.getElementById("contactForm").addEventListener("submit",
+function(e){
+e.preventDefault();
+emailjs.sendForm("service_ce39zne", "template_5x8wm2w",
+this)
+.then(() => alert("Message sent successfully!"))
+.catch(() => alert("Failed to send message"));
+});
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

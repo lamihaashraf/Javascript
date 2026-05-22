@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <h1>Fruits</h1><hr> -->
+<h1>user list</h1><hr>
+
+    <script>
+
+    //     let fruits=['apple','banana','orange','kiwi']
+
+
+    //    let listitems=fruits.map((item)=>{
+    //     return `<li>${item}</li>`
+    //    })
+    // document.body.innerHTML +=`<ul> ${listitems.join('')} </ul>`
+
+      
+    const user=[
+        {id:1,name:'lami'},
+        {id:2,name:'jsl'},
+        {id:3,name:'shama'},
+        {id:4,name:'nisha'},
+        {id:5,name:'abc'}
+
+    ]
+    let users=user.map((item)=>{
+        return`<li>${item.name}`
+    })
+    console.log(users)
+
+document.body.innerHTML += `<ul>${users.join('')}<ul>`
+    
+    </script>
+</body>
+</html>

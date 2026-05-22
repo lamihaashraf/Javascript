@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="txt">Hello World</h1>
+
+    <input type="text" name="gender" value="male">
+    <input type="text" name="gender" value="female">
+
+    <p class="para">first paragraph</p>
+    <p class="para">second paragraph</p>
+
+    <h1 id="heading">welcome</h1>
+
+    <div id="title"></div>
+
+    <p class="info">Hello</p>
+    <p class="info">world</p>
+    <p class="info">info</p>
+    
+
+
+
+    <script>
+        // getElementById()
+
+
+        // const heading=document.getElementById('txt')
+        // console.log(heading)
+
+
+
+        const heading=document.getElementById('txt')
+        heading.textContent='New Text'
+        heading.style.color='red'
+        heading.style.background='yellow'
+
+
+
+        //  getElementsByName()
+
+         const genderOption=document.getElementsByName('gender')
+         genderOption[0].style.background='green'
+         genderOption[1].style.border='1px solid red'
+         genderOption[0].style.color='blue'
+
+        // getElementsByClassName()
+
+        const items=document.getElementsByClassName('para')
+        items[0].style.color='red'
+        items[0].style.background='pink'
+        
+
+        items[1].style.color='green'
+        items[1].style.background='beige'
+
+
+        //    querySelector
+
+    //    const head=document.querySelector('#heading')
+    //    head.innerHTML='Greet'
+    //    head.style.color='pink'
+
+    //   const result=document.querySelector('#title')
+    //   result.innerHTML='<p>this is the content for greet</p>'
+    //   result.style.color='red'
+    //   result.style.background='yellow'
+
+    //   by class 
+     
+
+    //  querySelectorAll()
+
+let infoText=document.querySelectorAll('.info')
+console.log(infoText)
+infoText.forEach((item)=>{
+    item.textContent='change text'
+})
+
+
+    </script>
+</body>
+</html>

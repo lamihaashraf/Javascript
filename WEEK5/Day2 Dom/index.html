@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <!-- <h1 class="txt">hello</h1>
+    <h1 class="txt">world</h1>
+    <h1 class="txt">cat</h1>
+    <h1 class="txt">apple</h1> -->
+
+  <!--  creating element to the DOM  -->
+
+  <div id="container"></div>
+
+    <!-- remove  -->
+<p id="para">Remove this paragraph</p>
+
+
+    <script>
+
+        // getElementsByTagName()
+
+    // const all_h1_tag=document.getElementsByTagName('h1')[1]
+    // console.log(all_h1_tag)
+    // all_h1_tag.textContent='New word'
+
+
+    // const all_h1_tag=document.getElementsByTagName('h1')
+    // console.log(all_h1_tag)
+    // all_h1_tag[1].textContent='New word'
+
+
+    //  allText=document.querySelectorAll('.txt')
+    //  allText.forEach((item)=>{
+    //     item.style.color='yellow'
+    //    item.style.backgroundColor='blue'
+    //  })
+
+
+    // creating element to the DOM 
+
+    const newpara=document.createElement("p")
+    newpara.textContent='hello,Lamihaaa'
+    newpara.style.color='red'
+    const box=document.getElementById("container")
+    box.appendChild(newpara)
+
+   
+    // remove 
+
+   const rem=document.getElementById('para')
+   rem.remove()
+
+    </script>
+</body>
+</html>

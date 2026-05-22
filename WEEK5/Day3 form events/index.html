@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<!-- form events -->
+
+<!-- submit  -->
+
+<form id="myform">
+    <input type="text" id="name" placeholder="enter ur name">
+    <button type="submit">submit</button>
+</form>
+
+<p id="message"></p>
+
+
+
+<!-- input  -->
+ <form>
+    <input type="text" id="username" placeholder="Type here...  ">
+</form>
+<p id="previewText"></p>
+
+
+<!-- focus and blur-->
+<form>
+<input type="text" id="email" placeholder="email">
+</form>
+
+
+<!-- change  -->
+<select id="country">
+    <option>india</option>
+    <option>uk</option>
+    <option>usa</option>
+
+</select>
+
+<!-- reset -->
+ <form id="signup">
+    <input type="text" placeholder="name">
+    <button type="reset">reset</button>
+ </form>
+
+
+
+    <script>
+
+
+// submit 
+const form=document.getElementById('myform')
+const nameInput=document.getElementById('name')
+const message=document.getElementById('message')
+
+form.addEventListener('submit',function(event){
+    event.preventDefault()  //stop page reload
+    message.textContent=nameInput.value
+    // message.textContent='Hello'+nameInput.value
+
+})
+
+
+
+
+// input 
+
+
+document.getElementById('username').addEventListener('input',function(){
+    document.getElementById('previewText').textContent=this.value
+})
+
+
+
+
+// focus 
+
+document.getElementById('email').addEventListener('focus',function(){
+    this.style.backgroundColor='blue'
+})
+
+// blur 
+
+document.getElementById('email').addEventListener('blur',function(){
+    this.style.backgroundColor='white'
+})
+
+// change
+
+document.getElementById('country').addEventListener('change',function(){
+    alert('u have selected'+this.value)
+})
+
+
+// reset 
+
+document.getElementById('signup').addEventListener('reset',function(){
+    alert('form cleared')
+})
+
+
+
+
+
+
+    </script>
+</body>
+</html>
